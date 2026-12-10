@@ -1,0 +1,43 @@
+{
+  "random_forest": {
+    "Time (sec)": 0.437,
+    "Accuracy": 0.8658,
+    "Precision": 0.5453,
+    "Recall": 0.8037,
+    "F1": 0.6497,
+    "ROC-AUC": 0.9279
+  },
+  "xgboost": {
+    "Time (sec)": 0.434,
+    "Accuracy": 0.88,
+    "Precision": 0.5927,
+    "Recall": 0.7199,
+    "F1": 0.6501,
+    "ROC-AUC": 0.9241
+  },
+  "lightgbm": {
+    "Time (sec)": 0.198,
+    "Accuracy": 0.8727,
+    "Precision": 0.5651,
+    "Recall": 0.7723,
+    "F1": 0.6527,
+    "ROC-AUC": 0.9265
+  },
+  "catboost": {
+    "Time (sec)": 0.963,
+    "Accuracy": 0.869,
+    "Precision": 0.5526,
+    "Recall": 0.8115,
+    "F1": 0.6575,
+    "ROC-AUC": 0.9268
+  },
+  "best_model": "CatBoost (Optuna)",
+  "best_roc_auc": 0.9345137761261633,
+  "best_params": {
+    "iterations": 350,
+    "depth": 7,
+    "learning_rate": 0.011951626569700833,
+    "l2_leaf_reg": 6.576031659264694,
+    "border_count": 137
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "freq": "h",
+  "horizon": 168,
+  "lags": [
+    1,
+    24,
+    168
+  ],
+  "rolls": [
+    24,
+    168
+  ],
+  "strategy": "recursive",
+  "seasonal_periods": [
+    24,
+    168
+  ]
+}

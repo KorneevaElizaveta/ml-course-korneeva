@@ -1,0 +1,27 @@
+{
+  "order": [
+    1,
+    1,
+    1
+  ],
+  "seasonal_order": [
+    1,
+    1,
+    0,
+    24
+  ],
+  "freq": "h",
+  "exog_features": [
+    "is_weekend",
+    "sin24_1",
+    "sin24_2",
+    "sin24_3",
+    "cos24_1",
+    "cos24_2",
+    "cos24_3",
+    "sin168_1",
+    "sin168_2",
+    "cos168_1",
+    "cos168_2"
+  ]
+}
